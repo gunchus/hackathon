@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule - Daily Appointments</title>
+    <link rel="stylesheet" href="/resources/schedule.css">
+</head>
+<body>
+    <div class="container">
+      <!-- User Input Form Section -->
+        <section class="user-input-section">
+            <div class="form-card">
+                <h3 class="form-title">Schedule Personalizer</h3>
+                <p class="form-description">Tell us about yourself to get a customized schedule experience.</p>
+                
+                <form id="userForm" class="user-form">
+                    <div class="form-group">
+                        <label for="userName" class="form-label">Name</label>
+                        <input
+                            type="text"
+                            id="userName"
+                            name="userName"
+                            class="form-input"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="userGrade" class="form-label">Grade</label>
+                        <select
+                            id="userGrade"
+                            name="userGrade"
+                            class="form-input"
+                            required
+                        >
+                        <option value="" disabled selected hidden>-- Select an grade --</option>
+                        <option value="1">1st grade</option>
+                        <option value="2">2nd grade</option>
+                        <option value="3">3rd grade</option>
+                        <option value="4">4th grade</option>
+                        <option value="5">5th grade</option>
+                        <option value="6">6th grade</option>
+                        <option value="7">7th grade</option>
+                        <option value="8">8th grade</option>
+                        <option value="9">9th grade</option>
+                        <option value="10">10th grade</option>
+                        <option value="11">11th grade</option>
+                        <option value="12">12th grade</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="userInterests" class="form-label">Interests</label>
+                        <textarea
+                            id="userInterests"
+                            name="userInterests"
+                            class="form-textarea"
+                            placeholder="Tell us about your interests, hobbies, and preferences..."
+                            rows="3"
+                            required
+                        ></textarea>
+                    </div>
+                    
+                    <button type="submit" class="get-schedule-btn" id="getScheduleBtn">
+                        <span class="btn-icon">📅</span>
+                        Get My Schedule
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Appointments Section -->
+        <section class="appointments-section">
+            <div class="section-header">
+                <h3 class="section-title">Today's Appointments</h3>
+            </div>
+            <div class="schedule-summary" id="scheduleSummary">
+                    <span class="appointment-count" id="appointmentCount">0 appointments</span>
+            </div>
+            
+            <div class="appointments-container" id="appointmentsContainer">
+                <!-- Appointments will be dynamically loaded here -->
+            </div>
+        </section>
+    </div>
+
+    <script src="/resources/schedule.js"></script>
+
+</body>
+</html>
